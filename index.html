@@ -209,6 +209,9 @@ h2.sub{font-size:21px;color:var(--navy);margin:48px 0 16px;text-wrap:balance}
 .badge{display:inline-block;font-size:12px;font-weight:700;padding:0 7px;border-radius:3px;color:#fff;vertical-align:1px}
 .b-l2{background:#2a9a44}.b-sl{background:#5f7fb8}.b-bus{background:#3567d0}.b-vil{background:#3f8d33}.b-air{background:#7a6236}
 .note{font-size:13px;color:var(--muted);margin-top:12px}
+.car-note{border:1px solid var(--line);border-radius:8px;padding:20px}
+.car-note p{margin:0 0 6px}
+.car-note .car-lead{font-size:17px;font-weight:700;color:var(--navy)}
 .stay{border:1px solid var(--line);border-radius:8px;padding:20px;display:grid;grid-template-columns:1fr auto;gap:12px 24px;align-items:start}
 .stay>*{min-width:0}
 .stay h3{margin:0;color:var(--navy);font-size:18px}
@@ -678,8 +681,15 @@ small[lang="ko"]{font-size:12px;color:var(--muted);font-weight:400;margin-left:2
           <h3><span class="ko">그 외의 노선</span><span class="en">Other Routes</span></h3>
           <p><span class="ko">다른 노선으로 오시는 분은 서울대학교 공식 홈페이지의 대중교통 안내를 참고하세요.</span><span class="en">For other routes, see the public transportation guide on the official Seoul National University website.</span></p>
           <p><span class="ko"><span class="badge b-l2">2호선</span> 서울대입구역(5511·5513), <span class="badge b-sl">신림선</span> 관악산(서울대)역(5516)에서 오는 버스는 노천강당이 아니라 기숙사삼거리에 섭니다.</span><span class="en">Buses from <span class="badge b-l2">Line 2</span> Seoul Nat'l Univ. Stn. (5511, 5513) and <span class="badge b-sl">Sillim Line</span> Gwanaksan (SNU) Stn. (5516) stop at Gisuksa Samgeori, not Nocheon Gangdang.</span></p>
-          <a class="link-big" href="https://www.snu.ac.kr/about/gwanak/transportation/public" target="_blank" rel="noopener"><span class="ko">서울대학교 공식 홈페이지 대중교통 안내</span><span class="en">SNU official website: Public Transportation</span><span aria-hidden="true">↗</span></a>
+          <a class="link-big" href="https://www.snu.ac.kr/about/gwanak/transportation/public" target="_blank" rel="noopener"><span class="ko">서울대학교 공식 홈페이지 대중교통 안내</span><span class="en">SNU official website: Public Transportation</span></a>
         </div></div>
+      </div>
+
+      <!-- 자가용: 요금 숫자·링크는 넣지 않음(공식 주차 페이지의 할인권 설명이 오히려 헷갈려서, 2026-12-18 사용자 결정) -->
+      <h2 class="sub"><span class="ko">자가용으로 오시는 분</span><span class="en">By Car</span></h2>
+      <div class="car-note">
+        <p class="car-lead"><span class="ko">행사장 주변은 주차 공간이 좁습니다. 되도록 대중교통을 이용해 주세요.</span><span class="en">Parking near the venue is limited. Please use public transportation if you can.</span></p>
+        <p><span class="ko">캠퍼스 주차는 유료입니다.</span><span class="en">Parking on campus is not free.</span></p>
       </div>
     </div>
 
